@@ -1,0 +1,20 @@
+{
+  "name": "globalbazaar-fx-service",
+  "version": "0.1.0",
+  "description": "Servicio prototipo de precios multidivisa con cache.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "decimal.js": "^10.4.3",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
